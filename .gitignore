@@ -39,3 +39,19 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# security hygiene
+.env
+.env.*
+!.env.example
+!.env.template
+*.db
+*.sqlite
+*.sqlite3
+__pycache__/
+*.pyc
+graphify-out/
+playwright-report/
+test-results/
+.turbo/
+.agents/skills/
